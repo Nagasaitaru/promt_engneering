@@ -1,0 +1,24 @@
+Prompt Engineering Workshop — Course Overview
+Narasaraopeta Engineering College (Autonomous)
+Department of Computer Science and Engineering
+
+Course Name: Prompt Engineering (Skill Enhancement Course)
+Program: IV B.Tech, I Semester
+Credits: 2 (Skill Enhancement Course)
+Workshop Format: 3-day intensive (7 hours per day, 21 hours total)
+
+Course Objectives:
+1. Apply iterative prompting for clarity and context.
+2. Create varied prompts to steer model outputs.
+3. Construct chain-of-thought and structured prompts.
+4. Develop retrieval-augmented pipelines to ground outputs.
+5. Evaluate LLM agents and multimodal apps for ethics and robustness.
+
+Delivery Platform: Google Colab with Groq API (text) and Google AI Studio (multimodal).
+No local software installation is required.
+
+Course Coordinator: Dr. S. Venkateswara Rao (example — update with actual name)
+Workshop Lead Faculty: CSE Department AI Lab Team
+
+Important: This document is used for RAG lab exercises. Answers to RAG test questions
+must come from these workshop corpus files, not from general model knowledge.

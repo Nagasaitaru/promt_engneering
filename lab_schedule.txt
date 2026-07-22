@@ -1,0 +1,28 @@
+Prompt Engineering Workshop — 3-Day Lab Schedule
+Narasaraopeta Engineering College (Autonomous)
+
+DAY 1 — Prompt Foundations and Control (7 hours)
+Notebook: Day1_Prompt_Foundations.ipynb
+Mini-Labs: 1.1 Connect, 1.2 Baseline vs Enhanced, 1.3 Iterative Refinement,
+           1.4 Diagnose and Fix, 1.5 Zero vs Few-shot, 1.6 Role and Negative,
+           1.7 Constraints and Markdown
+
+DAY 2 — Structure, Reasoning and RAG (7 hours)
+Notebook: Day2_RAG_Pipeline.ipynb
+Mini-Labs: 2.1 JSON Output, 2.2 Chain-of-Thought, 2.3 Task Decomposition,
+           2.4 First LCEL Chain, 2.5 Document Indexing, 2.6 RAG Chain
+
+DAY 3 — Agents, Multimodal, Evaluation and Ethics (7 hours)
+Notebook: Day3_Agents_Ethics.ipynb
+Mini-Labs: 3.1 Calculator Agent, 3.2 Multimodal, 3.3 Manual Evaluation,
+           3.4 LLM-as-Judge, 3.5 Prompt Injection, 3.6 Ethics and Wrap-up
+
+Total Mini-Labs: 19 (covering all 16 syllabus lab experiments)
+
+Pre-work required before Day 1:
+- Groq API key (console.groq.com)
+- Gemini API key (aistudio.google.com)
+- Hugging Face token (huggingface.co) for Day 2 embeddings
+
+RAG Test Question Example: "How many mini-labs are in the 3-day workshop?"
+Correct Answer: 19 mini-labs

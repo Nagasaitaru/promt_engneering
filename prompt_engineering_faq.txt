@@ -1,0 +1,33 @@
+Prompt Engineering Workshop — Frequently Asked Questions
+Narasaraopeta Engineering College (Autonomous)
+
+Q1: What API providers do we use in this workshop?
+A1: We use Groq for text generation (free tier), Google Gemini for multimodal labs,
+    and Hugging Face Inference API for embeddings in RAG labs.
+
+Q2: Do students need to pay for API access?
+A2: No. All required APIs have free tiers. Each student creates their own free API keys
+    before Day 1. No credit card is required for Groq or Google AI Studio.
+
+Q3: What is the maximum API calls per student per day?
+A3: The shared notebook helper limits calls to 40 per day to prevent rate-limit errors
+    during the workshop.
+
+Q4: What model does Groq use in the notebooks?
+A4: The default model is llama-3.3-70b-versatile for text labs.
+
+Q5: What is RAG and why do we use it?
+A5: Retrieval-Augmented Generation (RAG) retrieves relevant text from a document index
+    before generating an answer. This grounds the LLM response in your own documents
+    and reduces hallucination on private or college-specific facts.
+
+Q6: What is prompt injection?
+A6: Prompt injection is when a user or document tries to override system instructions,
+    for example by saying "Ignore previous instructions." Lab 3.5 teaches detection and
+    mitigation using hardened system prompts.
+
+Q7: How many hours is the workshop per day?
+A7: 7 hours per day for 3 days, totaling 21 contact hours.
+
+RAG Test Question Example: "What is the default Groq model in the notebooks?"
+Correct Answer: llama-3.3-70b-versatile
